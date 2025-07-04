@@ -3,8 +3,8 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "nuxt build",
-    "dev": "nuxt dev",
+    "build": "node init && nuxt build",
+    "dev": "node init && nuxt dev",
     "generate": "nuxt generate",
     "preview": "nuxt preview",
     "postinstall": "nuxt prepare"
@@ -24,7 +24,9 @@
     "@types/bcryptjs": "^2.4.6",
     "bcryptjs": "^2.4.3",
     "bootstrap": "^5.3.3",
+    "dotenv": "^8.2.0",
     "lucia": "^3.2.0",
+    "node-fetch": "^3.3.2",
     "nuxt-mongoose": "^1.0.6",
     "oslo": "^1.2.1",
     "pinia": "^2.2.2",
